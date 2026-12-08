@@ -20,7 +20,7 @@ Currently **Head of Fullstack** at [Digital Attitude](https://www.digitalattitud
 ### What I care about
 
 - Owning delivery end-to-end: product sense + project discipline + team productivity
-- Work that makes sense — serving customers and humanity for the good
+- Work that makes sense, ideally: serving customers and humanity for the good
 - Nimble, scalable systems with clear ownership over data and costs
 - Remote collaboration that stays transparent and human
 
