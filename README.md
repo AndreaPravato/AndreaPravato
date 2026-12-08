@@ -1,6 +1,6 @@
 ```ts
 type AndreaPravato = {
-  role: "Head of Fullstack Engineering · builder & founder mindset · family-first";
+  role: "Head of Engineering, Fullstack · builder & founder mindset · family-first";
   focus: ["product", "people", "critical systems at scale"];
   stack: ["TypeScript", "React/Next.js", "Node.js", "AWS", "PostgreSQL"];
   location: "Italy (remote)";
@@ -26,7 +26,7 @@ Currently **Head of Fullstack** at [Digital Attitude](https://www.digitalattitud
 
 ### Stack I use most
 
-`TypeScript` · `Node.js` · `React` / `Next.js` · `Svelte` / `SvelteKit` · `AWS` · `Azure` · `Terraform` · `Docker` · `Kubernetes` · `PostgreSQL` · AI-assisted development
+`TypeScript` · `Node.js` · `React` / `Next.js` · `Svelte` / `SvelteKit` · `AWS` · `Azure` · `Terraform` · `Docker` · `Kubernetes` · `PostgreSQL` · `AI-assisted development`
 
 Also across career: Java, Scala, Python, Vue/Nuxt, Blockchain, Mirth Connect, Mulesoft and more.
 
@@ -38,7 +38,7 @@ Current passion projects: AI-enabled factories, Elixir, self-sovereign and polyc
 - **AWS Certified Developer – Associate** (DVA-C02)
 - **PRINCE2® Foundation** (6th Edition)
 
-*Principal ones only — more on request.*
+*More on request.*
 
 ### Elsewhere
 
